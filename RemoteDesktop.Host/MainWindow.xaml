@@ -1,0 +1,29 @@
+<Window x:Class="RemoteDesktop.Host.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Remote Desktop Host" Height="480" Width="720">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Button x:Name="BtnStart" Grid.Column="0" Margin="2" Padding="8,4" Click="BtnStart_Click">Start Hosting</Button>
+            <Button x:Name="BtnStop" Grid.Column="1" Margin="2" Padding="8,4" Click="BtnStop_Click" IsEnabled="False">Stop</Button>
+            <TextBox x:Name="TxtSessionId" Grid.Column="2" Margin="4" VerticalAlignment="Center" Text="session-123"/>
+        </Grid>
+
+        <Border Grid.Row="1" Margin="4" BorderThickness="1" CornerRadius="6" Padding="4">
+            <Grid>
+                <Image x:Name="PreviewImage" Stretch="Uniform"/>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
